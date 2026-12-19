@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="package.json">
-    <img src="https://img.shields.io/badge/version-0.1.13-green.svg" alt="Version">
+    <img src="https://img.shields.io/badge/version-0.5.2-green.svg" alt="Version">
   </a>
   <a href="http://discord.gg/3tpscUy32u">
     <img src="https://img.shields.io/discord/1558718330611703828?logo=discord" alt="Discord">
