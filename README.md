@@ -16,7 +16,7 @@
   <a href="package.json">
     <img src="https://img.shields.io/badge/version-0.5.3--2-green.svg" alt="Version">
   </a>
-  <a href="https://discord.gg/3tpscUy32u">
+  <a href="https://discord.gg/SBkPa6Mgxs">
     <img src="https://img.shields.io/discord/1558718330611703828?logo=discord" alt="Discord">
   </a>
   <a href="https://github.com/pinnyangdev/lubit-engine/commits/main">
@@ -86,4 +86,4 @@ Pro 는 31일 이용이고 자동 결제가 없습니다.
 ## 문의
 
 - 문의: <https://lubit.kr/contact>
-- 디스코드: <https://discord.gg/3tpscUy32u>
+- 디스코드: <https://discord.gg/SBkPa6Mgxs>
